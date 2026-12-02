@@ -1,6 +1,7 @@
 name: Run TODO Update
 
 on:
+  workflow_dispatch:
   push:
     branches: [dev]
     paths:
