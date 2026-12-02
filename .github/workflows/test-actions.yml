@@ -1,0 +1,13 @@
+name: Test Actions
+
+on:
+  push:
+    branches: [dev]
+    paths:
+      - '.github/workflows/test-actions.yml'
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo hello
