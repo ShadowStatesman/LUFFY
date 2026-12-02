@@ -1,7 +1,10 @@
 name: Temp Update TODOs
 
 on:
-  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/temp-update-todos.yml'
 
 jobs:
   update-readme-todos:
