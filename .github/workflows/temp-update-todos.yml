@@ -3,9 +3,6 @@ name: Temp Update TODOs
 on:
   workflow_dispatch:
 
-permissions:
-  contents: write
-
 jobs:
   update-readme-todos:
     runs-on: ubuntu-latest
